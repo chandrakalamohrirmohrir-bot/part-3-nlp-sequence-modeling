@@ -1,0 +1,15 @@
+Text: I need information about the payment process. My ticket number is 78732. Please respond as soon as possible.
+Prediction: [0.32397664 0.35373512 0.3222883 ]
+
+Text: I need information about the payment process.
+Prediction: [0.32397664 0.35373512 0.3222883 ]
+
+Text: The refund process was fast and convenient. I appreciate the quick response.
+Prediction: [0.32397664 0.35373512 0.3222883 ]
+
+Text: My refund is still pending and this experience is frustrating. My ticket number is 33927.
+Prediction: [0.32397664 0.35373512 0.3222883 ]
+
+Text: Please tell me how to update my account details.
+Prediction: [0.32397664 0.35373512 0.3222883 ]
+
